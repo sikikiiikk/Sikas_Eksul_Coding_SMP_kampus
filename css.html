@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    background-color: rgb(243, 232, 222);
+    color: #000000;
+    line-height: 1.6;
+}
+
+header {
+    background-color: rgb(240, 224, 212);
+    padding: 10px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: left;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: rgb(150, 131, 109);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: burlywood;
+}
